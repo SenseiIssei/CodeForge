@@ -193,3 +193,8 @@ Implement `languages/base.Backend`: `probe()` to detect the toolchain, `type_nam
 and `literal()` to render values, `starter()` and `harness()` to generate code, and
 `run()` to build and execute. Register it in `languages/__init__.py`, add solutions to
 the problems in `problems_multi.py`, and run `python selftest_multi.py <your-language>`.
+
+## Support
+
+CodeForge is free and stays free. I build it after work. If it helped you get
+ready for an interview, you can buy me a coffee on [Ko-fi](https://ko-fi.com/senseiissei).
