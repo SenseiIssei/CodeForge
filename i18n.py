@@ -87,6 +87,11 @@ UI: dict[str, dict[str, str]] = {
         "de": "Strg+Enter führt aus · Strg+1..5 wechselt den Tab",
         "fr": "Ctrl+Entrée exécute · Ctrl+1..5 change d'onglet",
         "es": "Ctrl+Intro ejecuta · Ctrl+1..5 cambia de pestaña"},
+    "shell.kofi": {
+        "en": "Support CodeForge on Ko-fi",
+        "de": "CodeForge auf Ko-fi unterstützen",
+        "fr": "Soutenir CodeForge sur Ko-fi",
+        "es": "Apoyar CodeForge en Ko-fi"},
     "shell.lang_hint": {
         "en": "Click the flag to change the language",
         "de": "Klick auf die Flagge, um die Sprache zu wechseln",

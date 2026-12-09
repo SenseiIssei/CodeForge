@@ -861,6 +861,14 @@ class ProgressView(tk.Frame):
 # ===========================================================================
 #  APP SHELL
 # ===========================================================================
+KOFI_URL = "https://ko-fi.com/senseiissei"
+
+
+def _open_kofi() -> None:
+    import webbrowser  # only loaded when someone clicks the link
+    webbrowser.open(KOFI_URL)
+
+
 class App(tk.Tk):
     NAV = ["learn", "practice", "interview", "playground", "progress"]
 
@@ -984,6 +992,14 @@ class App(tk.Tk):
         self.toast = tk.Label(bar, text="", bg=T.PANEL, fg=T.GREEN,
                               font=T.fonts()["small_bold"])
         self.toast.pack(fill="x", padx=18, pady=(0, 6))
+
+        # The only place CodeForge mentions Ko-fi: a quiet link, never a popup.
+        kofi = tk.Label(bar, text=t("shell.kofi"), bg=T.PANEL, fg=T.MUTED,
+                        font=T.fonts()["tiny"], cursor="hand2", anchor="w")
+        kofi.pack(anchor="w", padx=18, pady=(0, 6))
+        kofi.bind("<Button-1>", lambda e: _open_kofi())
+        kofi.bind("<Enter>", lambda e: kofi.configure(fg=T.ACCENT))
+        kofi.bind("<Leave>", lambda e: kofi.configure(fg=T.MUTED))
 
         tk.Label(bar, text=t("shell.shortcuts"),
                  bg=T.PANEL, fg=T.FAINT, font=T.fonts()["tiny"],
